@@ -39,7 +39,7 @@
 // }
 // else if(age <=5){
 //     console.log("no")
-  
+
 // }
 //   else{
 //         console.log( "yes" )
@@ -50,7 +50,7 @@
 //             console.log("*")
 //             //  console.log("hello")
 //         }
-       
+
 //     }
 
 
@@ -60,7 +60,7 @@
 // }
 
 // function percentage(math ,science,history){
- 
+
 //   let totalmarks=marks(math+science+history);
 //    let calpercentage =(totalmarks/300)*100;
 //     console.log(`totalpercentage=`,calpercentage);
@@ -109,3 +109,18 @@
 // console.log(product[0][0],`price=`,product[0][1]);
 // console.log(product[1][0],`price=`,product[1][1]);
 // console.log(product[2][0],`price=`,product[2][1])               answer nahi aa raha hai
+
+
+
+console.log(a)
+a = 12
+
+
+function fun() {
+
+    fun1()
+    console.log(b)
+    fun1()
+    let b = 12
+}
+
