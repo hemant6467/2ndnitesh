@@ -9,9 +9,9 @@
 // ["LAPTOP", "MOBILE", "HEADPHONES"]
 
 
-let shop = ["laptop", "mobile", "headphones"];
-shop1 = shop.map(shop => shop.toUpperCase())
-console.log(shop1)
+// let shop = ["laptop", "mobile", "headphones"];
+// shop1 = shop.map(shop => shop.toUpperCase())
+// console.log(shop1) 
 
 
 
@@ -24,9 +24,9 @@ console.log(shop1)
 // Output: 
 // ["₹100", "₹250", "₹500"]
 
-let product = [100, 250, 500]
-productprize = product.map(product => `₹${product}`)
-console.log(productprize)
+// let product = [100, 250, 500]
+// productprize = product.map(product => `₹${product}`)
+// console.log(productprize)
 
 
 // 3. Extract User Names 
@@ -42,12 +42,12 @@ console.log(productprize)
 // ["Rahul", "Priya"]
 
 
-let arr = [
-    { name: "Rahul", email: "rahul@example.com" },
-    { name: "Priya", email: "priya@example.com" }
-]
-newarr = arr.map(arr => arr.name)
-console.log(newarr)
+// let arr = [
+//     { name: "Rahul", email: "rahul@example.com" },
+//     { name: "Priya", email: "priya@example.com" }
+// ]
+// newarr = arr.map(arr => arr.name)
+// console.log(newarr)
 
 
 // 4. Create Updated Product Prices 
@@ -55,10 +55,10 @@ console.log(newarr)
 // 10%. Keep the original array unchanged. 
 
 
-productprize = [100, 200, 300]
-console.log(`original prize`, productprize)
-increaseprize = productprize.map(productprize => (productprize * 10) / 100 + productprize)
-console.log(`increase prize`, increaseprize)
+// productprize = [100, 200, 300]
+// console.log(`original prize`, productprize)
+// increaseprize = productprize.map(productprize => (productprize * 10) / 100 + productprize)
+// console.log(`increase prize`, increaseprize)
 
 
 // 5. Update Object Data Immutably 
@@ -82,7 +82,13 @@ console.log(`increase prize`, increaseprize)
 //     { name: "Rahul", role: "student" },
 //     { name: "Priya", role: "student" }
 // ]
-// console.log(work.map(work => work.role))
+
+// let updatework = work.map(user=>({
+//     ...user,
+//     role:"developer"
+// }))
+// console.log("Updated Array:",updatework);
+// console.log("original Array:",work)
 
 
 
@@ -106,7 +112,10 @@ console.log(`increase prize`, increaseprize)
 //     { name: "Laptop", price: 50000 },
 //     { name: "Mouse", price: 500 }
 // ]
-// shop2=shop.map(shop=>shop,`instock:true`)
+// shop2=shop.map(product=>({
+//     ...product,
+//     instock:true
+// }))
 // console.log(shop2)
 
 
@@ -120,11 +129,12 @@ console.log(`increase prize`, increaseprize)
 // Output: 
 // HTML 
 // CSS 
-// JavaScript
+// // JavaScript
 
 // html=["HTML", "CSS", "JavaScript"];
-// html1=html.forEach(html=>html)
-// console.log(html1)
+// html.forEach(tech=>{
+//     console.log(tech);
+// })
 
 
 // 8. Create a New Array Using map() 
@@ -137,9 +147,9 @@ console.log(`increase prize`, increaseprize)
 // ["HTML", "CSS", "JAVASCRIPT"]
 
 
-html = ["html", "css", "javascript"];
-html3 = html.map(html => html.toUpperCase())
-console.log(html3)
+// html = ["html", "css", "javascript"];
+// html3 = html.map(html => html.toUpperCase())
+// console.log(html3)
 
 
 // 9. Format User Names Using map() 
@@ -152,9 +162,9 @@ console.log(html3)
 // ["User: Rahul", "User: Priya", "User: Aman"]
 
 
-let naming = ["Rahul", "Priya", "Aman"]
-naming1 = naming.map(naming => `user:${naming}`)
-console.log(naming1)
+// let naming = ["Rahul", "Priya", "Aman"]
+// naming1 = naming.map(naming => `user:${naming}`)
+// console.log(naming1)
 
 
 
@@ -174,12 +184,12 @@ console.log(naming1)
 // ]
 
 
-shop = [
-    { name: "Laptop", inStock: true },
-    { name: "Mouse", inStock: false }
-]
-shop2 = shop.filter(shop => shop.inStock === true)
-console.log(shop2)
+// shop = [
+//     { name: "Laptop", inStock: true },
+//     { name: "Mouse", inStock: false }
+// ]
+// shop2 = shop.filter(shop => shop.inStock === true)
+// console.log(shop2)
 
 
 // 11. Filter Users by Role 
@@ -197,13 +207,13 @@ console.log(shop2)
 
 
 
-let name = [
-    { name: "Rahul", role: "developer" },
-    { name: "Priya", role: "student" },
-    { name: "nitesh", role: 'developer' }
-]
-name1 = name.filter(name => name.role === "developer")
-console.log(name1)
+// let name = [
+//     { name: "Rahul", role: "developer" },
+//     { name: "Priya", role: "student" },
+//     { name: "nitesh", role: 'developer' }
+// ]
+// name1 = name.filter(name => name.role === "developer")
+// console.log(name1)
 
 
 
@@ -222,13 +232,13 @@ console.log(name1)
 // ]
 
 
-shop = [
-    { name: "Mouse", price: 500 },
-    { name: "Keyboard", price: 1500 },
-    { name: "monitor", price: 2000 }
-]
-shop3 = shop.filter(shop => shop.price >= 1000)
-console.log(shop3)
+// shop = [
+//     { name: "Mouse", price: 500 },
+//     { name: "Keyboard", price: 1500 },
+//     { name: "monitor", price: 2000 }
+// ]
+// shop3 = shop.filter(shop => shop.price >= 1000)
+// console.log(shop3)
 
 
 // 13. Filter Active Users 
@@ -245,13 +255,13 @@ console.log(shop3)
 // ]
 
 
-shop = [
-    { name: "Rahul", isActive: true },
-    { name: "Priya", isActive: false }
-]
+// shop = [
+//     { name: "Rahul", isActive: true },
+//     { name: "Priya", isActive: false }
+// ]
 
-shop4 = shop.filter(shop => shop.isActive === true)
-console.log(shop4)
+// shop4 = shop.filter(shop => shop.isActive === true)
+// console.log(shop4)
 
 
 
@@ -263,9 +273,9 @@ console.log(shop4)
 // ["rahul@gmail.com", "aman@gmail.com"]
 
 
-let gmail = ["rahul@gmail.com", "priya@yahoo.com", "aman@gmail.com"]
-gmail1 = gmail.filter(gmail => gmail.endsWith("@gmail.com"))
-console.log(gmail1)
+// let gmail = ["rahul@gmail.com", "priya@yahoo.com", "aman@gmail.com"]
+// gmail1 = gmail.filter(gmail => gmail.endsWith("@gmail.com"))
+// console.log(gmail1)
 
 
 
@@ -279,8 +289,120 @@ console.log(gmail1)
 // 2000
 
 
-let prize = [500, 1200, 300]
-prize1 = prize.reduce(prize => prize)
-console.log(prize1)
+// let prize = [500, 1200, 300,100]
+// prize1 = prize.reduce((acc, curr) => acc + curr, 0)
+// console.log(prize1)
+
+// Question 16
+// Create an array of product names and use reduce() with an accumulator to count the total number of 
+// products. 
+// Example: 
+// Input: 
+// ["Laptop", "Mouse", "Keyboard"] 
+// Output: 
+3
+
+// let array=["Laptop", "Mouse", "Keyboard","nice"];
+// newarray =array.reduce(newarray=>array.length)
+// console.log(newarray)
 
 
+
+
+
+// Question 17
+// Create an array of cart item objects containing name and quantity. Use reduce() to calculate the total 
+// quantity of all items. 
+// Example: 
+// Input: 
+// [ 
+// { name: "Laptop", quantity: 1 }, 
+// { name: "Mouse", quantity: 2 } 
+// ] 
+// Output: 
+// 3
+
+// arr = [
+//     { name: "Laptop", quantity: 1 },
+//     { name: "Mouse", quantity: 2 },
+//     { name: "Mouse", quantity: 2 }
+
+// ]
+// const ar1 = arr.reduce((nam, quant) => {
+//     return nam + quant.quantity
+// }, 0)
+
+// ar1=arr.reduce((acc, curr) => acc + curr.quantity, 0)
+// console.log(ar1)
+
+
+
+// Question 18
+// Create an array of order objects containing amount. Use reduce() to calculate the total order amount. 
+// Example: 
+// Input: 
+// [ 
+// { amount: 500 }, 
+// { amount: 1000 }, 
+// { amount: 750 } 
+// ] 
+// Output: 
+// 2250 
+
+
+// let amm = [
+
+//     { amount: 500 },
+//     { amount: 1000 },
+//     { amount: 750 }
+// ]
+// amm1=amm.reduce((accurate,curent)=>accurate+curent.amount,0)
+// console.log(amm1)
+
+
+
+
+// Question 19
+// 19. Create a Comma-Separated String 
+// Create an array of frontend technologies and use reduce() to combine them into a single 
+// comma-separated string. 
+// Example: 
+// Input: 
+// ["HTML", "CSS", "JavaScript"] 
+// Output: 
+// "HTML, CSS, JavaScript" 
+
+// let html = ["HTML", "CSS", "JavaScript"]
+// // html1 = html.reduce((acc, cur) => acc + "," + cur)      // ye bhi code sahi hai
+// html1=html.reduce((acc,curr)=>{
+//     return acc+","+curr;
+// })
+// console.log(html1)
+
+
+
+// question 20
+// Create an array of cart items containing name, price, and quantity. Use reduce() to calculate the final 
+// cart total by multiplying the price and quantity of each item. 
+// Example 
+// Input: 
+// [ 
+// { name: "Mouse", price: 500, quantity: 2 }, 
+// { name: "Keyboard", price: 1000, quantity: 1 } 
+// ] 
+// Output: 
+// 2000 
+
+// let shop = [
+//     { name: "Mouse", price: 500, quantity: 2 },
+//     { name: "Keyboard", price: 1000, quantity: 1 }
+// ]
+
+// // let shop1=shop.reduce((acc,curr)=>acc+curr.price*curr.quantity)
+// // console.log(shop1)
+
+// let shop1=shop.reduce((pri,quantit)=>{
+//     return  pri+(quantit.price*quantit.quantity)
+// },0)
+
+// console.log(shop1)
